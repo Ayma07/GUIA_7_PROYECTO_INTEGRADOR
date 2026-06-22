@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GUIA_7_PROYECTO_INTEGRADOR/1.0.0": {
+        "runtime": {
+          "GUIA_7_PROYECTO_INTEGRADOR.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GUIA_7_PROYECTO_INTEGRADOR/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

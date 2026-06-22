@@ -1,0 +1,50 @@
+P001;Caja Sorpresa;10.00;98
+P002;Caja de Vino;20.00;3
+P003;Cuaderno Espiral A4;8.50;45
+P004;Lapicero Tinta Gel Negro;2.50;120
+P005;Lápiz Técnico 2B;1.20;200
+P006;Borrador de Miga de Pan;0.80;150
+P007;Tajador de Metal Doble;3.50;4
+P008;Regla de Alumnio 30cm;5.00;30
+P009;Tijera Escolar Goma;4.20;60
+P010;Goma en Barra 40g;6.50;2
+P011;Silicona Líquida 250ml;12.00;18
+P012;Plumones Escolares x12;14.50;25
+P013;Colores Largos x24;22.90;15
+P014;Cinta Embalaje Transparente;4.00;85
+P015;Corrector en Cinta;5.50;5
+P016;Notas Adhesivas 3x3;3.80;90
+P017;Resaltador Amarillo Fluo;3.00;110
+P018;Folder Manila A4 x25;10.00;40
+P019;Archivador Palanca Oficio;9.50;12
+P020;Engrapadora de Oficina;18.00;1
+P021;Grapas Standard 26/6;3.50;70
+P022;Perforador de 2 Huecos;15.00;8
+P023;Clips Mariposa N2 x100;4.50;55
+P024;Calculadora Científica Básica;35.00;14
+P025;Papel Bond A4 75g Millar;24.50;35
+P026;Plumón para Pizarra Azul;4.00;5
+P027;Pilas AA Alcalinas x4;11.50;42
+P028;Memoria USB 32GB;25.00;19
+P029;Cuaderno Control Controlado;6.00;50
+P030;Folder de Plástico con Liga;3.20;105
+P031;Estuche de Geometría;7.50;3
+P032;Cartulina Escolar Pliego;1.50;130
+P033;Papel Crespón Colores;1.00;200
+P034;Silicona en Barra Delgada;0.50;500
+P035;Pistola de Silicona Chica;15.00;2
+P036;Block de Dibujo Hojas Bond;4.50;28
+P037;Témperas x6 Colores;6.80;33
+P038;Pinceles Escolares Set x3;5.20;48
+P039;Plastilina en Barra x12;8.00;22
+P040;Grapas para Madera;6.50;15
+P041;Portaminas 0.5mm Metal;5.00;64
+P042;Minas 0.5mm HB Tubo;2.00;150
+P043;Organizador de Escritorio;22.00;4
+P044;Cutter Profesional Grande;8.50;17
+P045;Repuesto de Cuchillas Cutter;3.00;40
+P046;Cuaderno de Dibujo Anillado;9.00;21
+P047;Marcador Permanente Negro;3.50;88
+P048;Cinta Masking Tape 1 Pulgada;4.80;63
+P049;Tinta para Tampón Azul;5.00;27
+P050;Almohadilla para Sello N2;7.00;11
